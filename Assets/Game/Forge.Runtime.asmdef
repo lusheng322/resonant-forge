@@ -1,0 +1,6 @@
+{
+  "name": "Forge.Runtime",
+  "references": ["UnityEngine.UI"],
+  "defineConstraints": ["FORGE_HAS_UI"],
+  "versionDefines": [{"name":"com.unity.ugui","expression":"2.0.0","define":"FORGE_HAS_UI"}]
+}

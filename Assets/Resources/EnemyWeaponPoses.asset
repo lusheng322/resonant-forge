@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b29f60e709f53d34fb10b6342e523c63, type: 3}
+  m_Name: EnemyWeaponPoses
+  m_EditorClassIdentifier: Forge.Runtime::EnemyWeaponPoses
+  scout:
+    carry:
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+    attack:
+    - phase: 0
+      offset:
+        position: {x: 0.2693662, y: -0.064624816, z: -0.12743355}
+        rotation: {x: -0.00004174253, y: -0.00003626076, z: -0.000020494263, w: 1.0000001}
+  heavy:
+    carry:
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+    attack: []
+  hammerRightGrip: {x: 0, y: 0.46, z: 0}
+  hammerLeftGrip: {x: 0, y: 0.18, z: 0}

@@ -1,0 +1,144 @@
+EXP PASS title
+EXP PASS red zone
+EXP PASS gold refuge
+EXP PASS right button and reserved keys
+EXP PASS key persistence
+EXP PASS borderless fullscreen
+EXP PASS restore window size
+EXP PASS binding swap
+EXP PASS unarmed start
+EXP PASS pause
+EXP PASS first cast ward
+EXP PASS alternating casts
+EXP PASS second chance relic
+EXP PASS new skill and cooldown 4
+EXP PASS damage 4
+EXP PASS new skill and cooldown 5
+EXP PASS damage 5
+EXP PASS new skill and cooldown 6
+EXP PASS damage 6
+EXP PASS new skill and cooldown 7
+EXP PASS damage 7
+EXP PASS lantern lateral intercept
+EXP PASS lantern dodge after lock
+EXP PASS frost pull resisted Seer
+EXP PASS cast survives frost Seer
+EXP PASS strong stun Seer
+EXP PASS resist chained control Seer
+EXP PASS frost pull resisted King
+EXP PASS cast survives frost King
+EXP PASS strong stun King
+EXP PASS resist chained control King
+EXP PASS frost pull resisted Oracle
+EXP PASS cast survives frost Oracle
+EXP PASS strong stun Oracle
+EXP PASS resist chained control Oracle
+EXP PASS windup Lantern
+EXP PASS hit Lantern
+EXP PASS windup Seer
+EXP PASS hit Seer
+EXP PASS windup Runner
+EXP PASS hit Runner
+EXP PASS windup Weaver
+EXP PASS link interrupted
+EXP PASS windup Oracle
+EXP PASS hit Oracle
+EXP PASS lattice teleport
+EXP PASS perimeter 6
+EXP PASS perimeter resolution 6
+EXP PASS perimeter 12
+EXP PASS perimeter resolution 12
+EXP COMBAT circle room 5 hp=96.438
+EXP PASS enter 1
+EXP PASS choices 1
+EXP PASS direct to map 1
+EXP PASS commit before visit
+EXP PASS cannot preview another route
+EXP PASS resume locked shop
+EXP PASS visit consumed once
+EXP PASS buy relic and save
+EXP PASS save 1
+EXP PASS enter 2
+EXP PASS choices 2
+EXP PASS direct to map 2
+EXP PASS save 2
+EXP PASS enter 3
+EXP PASS seal respawn delay 3.0
+EXP PASS seal reinforcement 3.0
+EXP PASS seal respawn delay 3.1
+EXP PASS seal reinforcement 3.1
+EXP PASS seal stops reinforcements before cleanup 3
+EXP PASS choices 3
+EXP PASS direct to map 3
+EXP PASS save 3
+EXP PASS enter 4
+EXP PASS only slotted skills cast
+EXP PASS reinforcement 4
+EXP PASS choices 4
+EXP PASS direct to map 4
+EXP PASS resume route
+EXP PASS save 4
+EXP PASS enter 5
+EXP PASS choices 5
+EXP PASS direct to map 5
+EXP PASS save 5
+EXP PASS enter 6
+EXP PASS phase two 6
+EXP PASS ruler 6
+EXP PASS king charge
+EXP PASS pulse damage
+EXP PASS king charge resolved
+EXP PASS choices 6
+EXP PASS direct to map 6
+EXP PASS save 6
+EXP PASS enter 7
+EXP PASS refuge telegraph
+EXP PASS choices 7
+EXP PASS direct to map 7
+EXP PASS save 7
+EXP PASS enter 8
+EXP PASS reinforcement 8
+EXP PASS choices 8
+EXP PASS direct to map 8
+EXP PASS save 8
+EXP PASS enter 9
+EXP PASS choices 9
+EXP PASS direct to map 9
+EXP PASS save 9
+EXP PASS enter 10
+EXP PASS choices 10
+EXP PASS direct to map 10
+EXP PASS save 10
+EXP PASS enter 11
+EXP PASS seal respawn delay 11.0
+EXP PASS seal reinforcement 11.0
+EXP PASS seal respawn delay 11.1
+EXP PASS seal reinforcement 11.1
+EXP PASS last seal has pending wave
+EXP PASS seal stops reinforcements before cleanup 11
+EXP PASS choices 11
+EXP PASS direct to map 11
+EXP PASS save 11
+EXP PASS enter 12
+EXP PASS phase two 12
+EXP PASS ruler 12
+EXP PASS pulse damage
+EXP PASS victory
+EXP PASS endless boss 18
+EXP PASS independent saves and endless loop
+EXP PASS isolated defeat
+EXP COMBAT clear 1 hp=111.36
+EXP COMBAT clear 2 hp=87.04559
+EXP COMBAT clear 3 hp=90.5172
+EXP COMBAT clear 4 hp=102.5172
+EXP COMBAT clear 5 hp=114.5172
+EXP COMBAT clear 6 hp=87.1077
+EXP COMBAT clear 7 hp=120
+EXP COMBAT clear 8 hp=120
+EXP COMBAT clear 9 hp=120
+EXP COMBAT clear 10 hp=120
+EXP COMBAT clear 11 hp=120
+EXP COMBAT perimeter response=True
+EXP COMBAT Victory room=12 time=155.1264 hp=89.8853
+EXP PASS combat completion
+EXP COMPLETE errors=0
